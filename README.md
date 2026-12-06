@@ -29,7 +29,9 @@ Developed in a cross-functional student team (Developer, UI/UX Designer, Project
 
 | Main Menu | Interactive Task | Reward & Progress |
 | :---: | :---: | :---: |
-| ![Main Menu](screenshots/screen1.png) | ![Interactive Task](screenshots/screen2.png) | ![Reward Screen](screenshots/screen3.png) |
+| ![Main Menu](screenshots/screen1.jpg) | ![Interactive Task](screenshots/screen2.jpg) | ![Reward Screen](screenshots/screen4.jpg) |
+
+screenshots/screen3.jpg
 
 ---
 
