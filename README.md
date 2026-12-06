@@ -31,7 +31,7 @@ Developed in a cross-functional student team (Developer, UI/UX Designer, Project
 | :---: | :---: | :---: |
 | ![Main Menu](screenshots/screen1.jpg) | ![Interactive Task](screenshots/screen2.jpg) | ![Reward Screen](screenshots/screen4.jpg) |
 
-screenshots/screen3.jpg
+[Screenshot](screenshots/screen3.jpg)
 
 ---
 
