@@ -26,7 +26,6 @@ Developed in a cross-functional student team (Developer, UI/UX Designer, Project
 * **Adaptive Difficulty:** Dynamically adjusts task complexity based on the child's error rate and completion speed.
 
 ## 📸 Screenshots
-*(Replace the paths below with your actual screenshots uploaded to the `/screenshots` folder)*
 
 | Main Menu | Interactive Task | Reward & Progress |
 | :---: | :---: | :---: |
